@@ -1,0 +1,1 @@
+FeatherSheet · [Baixar](https://github.com/FeatherOffice/feathersheet/releases/latest) · [Relatar um defeito](https://github.com/FeatherOffice/feathersheet/issues/new/choose) · [Código](https://github.com/FeatherOffice/feathersheet) · Licença [GPL-3.0](https://github.com/FeatherOffice/feathersheet/blob/main/LICENSE)
